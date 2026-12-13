@@ -89,3 +89,6 @@ graph TD;
 - Few ads disclose pay, so salary bands are often Low confidence.
 - On Streamlit Community Cloud the SQLite files are temporary, so remembered currency can be lost on restart.
   Names typed in the web UI are not authenticated.
+
+## Live demo
+https://talent-market-scout-sandesh.streamlit.app (passcode shared with the submission)

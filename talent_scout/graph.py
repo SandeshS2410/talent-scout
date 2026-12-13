@@ -206,7 +206,7 @@ def write(s: State):
     brief = Brief.model_validate(brief).model_dump()
     r = brief["recommendations"]; band = r["salary_band"]
     md = [f"# Market brief: {s['clarity']['role']}, {s['clarity']['location']}", brief["summary"], "## Insights"]
-    md += [f"- **{i['confidence']}** ({str(i['postings']) + ' postings' if i['postings'] else 'Adzuna figure'}): {i['finding']}"
+    md += [f"- **{i['confidence']}** ({str(i['postings']) + ' postings' if i['postings'] else 'Adzuna figure' if i['finding'].startswith('Adzuna') else '0 postings'}): {i['finding']}"
            for i in brief["insights"]]
     md += ["## Recommendations", f"- Title: {r['job_title']}",
         (f"- Salary band: {band['currency']} {band['p25']:,} to {band['p75']:,} a year "
