@@ -1,0 +1,13 @@
+.env
+.streamlit/secrets.toml
+.cache/
+*.db*
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+# the assessment brief must not be committed
+*.pdf
+*.docx
+*.doc

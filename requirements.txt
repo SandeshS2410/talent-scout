@@ -1,0 +1,11 @@
+langgraph>=1.0
+langgraph-checkpoint-sqlite
+langchain>=1.0
+langchain-anthropic
+langchain-google-genai
+langchain-openai
+pydantic>=2
+requests
+python-dotenv
+streamlit
+pytest
